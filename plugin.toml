@@ -1,0 +1,5 @@
+id = "engram-memory-rune"
+name = "Engram memory"
+version = "1.0.0"
+contract = "1.13"
+description = "/memory: busca y lee memorias de Engram mediante MCP stdio."
