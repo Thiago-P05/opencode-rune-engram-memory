@@ -12,12 +12,6 @@ Plugin independiente de lectura de [Engram](https://github.com/Gentleman-Program
 Cada plugin es independiente: instalá solo el de la superficie que uses.
 
 
-## Capturas
-
-| Búsqueda | Detalle |
-|---|---|
-| ![Lista de memorias del proyecto](docs/images/memory-list.png) | ![Detalle de una memoria](docs/images/memory-detail.png) |
-
 ## Requisitos
 
 - OpenCode Rune con soporte de plugins y contrato **1.13**; probado con Rune dev en Windows.
