@@ -2,6 +2,12 @@
 
 Plugin independiente de lectura de [Engram](https://github.com/Gentleman-Programming/engram): abre `/memory` o `/memory palabras` en una sesión para buscar y consultar observaciones. Permite abrir un resultado y copiar su contenido. La interfaz está disponible en español e inglés.
 
+## Capturas
+
+| Búsqueda | Detalle |
+|---|---|
+| ![Lista de memorias del proyecto](docs/images/memory-list.png) | ![Detalle de una memoria](docs/images/memory-detail.png) |
+
 ## Requisitos
 
 - OpenCode Rune con soporte de plugins y contrato **1.13**; probado con Rune dev en Windows.
