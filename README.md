@@ -2,6 +2,16 @@
 
 Plugin independiente de lectura de [Engram](https://github.com/Gentleman-Programming/engram): abre `/memory` o `/memory palabras` en una sesión para buscar y consultar observaciones. Permite abrir un resultado y copiar su contenido. La interfaz está disponible en español e inglés.
 
+## Repos de la familia
+
+| Superficie | Perfiles de agentes | Memoria (Engram) | Datos de agentes |
+|---|---|---|---|
+| OpenCode Rune (app) | [opencode-rune-team-profiles](https://github.com/Thiago-P05/opencode-rune-team-profiles) | [opencode-rune-engram-memory](https://github.com/Thiago-P05/opencode-rune-engram-memory) | — |
+| OpenCode terminal (CLI/TUI) | [opencode-team-profiles](https://github.com/Thiago-P05/opencode-team-profiles) | [opencode-engram-memory](https://github.com/Thiago-P05/opencode-engram-memory) | [opencode-agent-definitions](https://github.com/Thiago-P05/opencode-agent-definitions) |
+
+Cada plugin es independiente: instalá solo el de la superficie que uses.
+
+
 ## Capturas
 
 | Búsqueda | Detalle |
